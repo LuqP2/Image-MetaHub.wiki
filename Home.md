@@ -1,31 +1,45 @@
-# Image MetaHub
+# Image MetaHub Wiki
 
-Image MetaHub is a local-first application for managing AI-generated image libraries. It indexes metadata from major generation tools (Automatic1111, ComfyUI, Midjourney) to provide advanced search, filtering, and organization capabilities without relying on cloud services.
+Image MetaHub is a local-first desktop app for browsing, searching, filtering, and organizing AI-generated images, videos, and audio files.
 
-## Overview
+It is built for large local libraries. Your files stay on your machine, metadata is indexed locally, and the app is designed around fast search, metadata inspection, curation, and generation workflows.
 
-As generative workflows produce thousands of iterations, standard file explorers become inefficient. Image MetaHub addresses this by parsing the generation parameters directly from image headers. This transforms a folder of files into a searchable database, allowing users to filter content by prompt, seed, model hash, sampler, and other technical specifications.
+## What Image MetaHub does
 
-## Key Capabilities
+Image MetaHub helps you:
 
-**Metadata Indexing & Search**
-The application reads hidden metadata from PNG, JPEG, and WebP files. It supports comprehensive parameter extraction for Stable Diffusion WebUIs (A1111, Forge, SD.Next), node-based workflows (ComfyUI, SwarmUI), and third-party tools like Midjourney and DrawThings. Users can perform complex queries combining positive/negative prompts, resource hashes, and generation settings.
+- Browse large folders of AI-generated media
+- Search prompts, filenames, models, LoRAs, samplers, schedulers, seeds, dimensions, tags, ratings, and metadata
+- Index metadata from popular AI image generators
+- Organize images with tags, favorites, ratings, collections, and automation rules
+- Inspect embedded ComfyUI workflows and node types
+- Track image lineage for img2img, inpaint, and outpaint workflows
+- Compare images and metadata
+- Reuse metadata in Automatic1111 and ComfyUI
+- Analyze generation habits and performance data when available
 
-**Smart Library Organization**
-To manage volume, the Smart Library feature uses visual analysis to group similar image variations into "Stacks". This consolidates the library view, allowing users to browse distinct concepts rather than scrolling through repetitive iterations.
+## Main areas
 
-**Workflow Integration**
-Image MetaHub integrates with local generation environments. It supports drag-and-drop functionality to send parameters back to Automatic1111 or ComfyUI for regeneration. For ComfyUI users, the application preserves and visualizes the full node graph within the interface.
+- [[Getting Started]]
+- [[Library and Curation]]
+- [[Metadata Support]]
+- [[ComfyUI Integration]]
+- [[Automatic1111 Integration]]
+- [[Smart Library]]
+- [[Pro Features]]
+- [[Settings and Privacy]]
+- [[Troubleshooting]]
 
-**Storage Management**
-The application includes utilities for library maintenance, including an experimental deduplication tool that analyzes image stacks to identify and archive redundant variations based on quality metrics.
+## Local-first by design
 
-## Getting Started
+Image MetaHub does not require a cloud account or upload your library. Indexing, cache, tags, shadow metadata, and browsing happen locally.
 
-### Installation
-Binaries are available for Windows, macOS, and Linux. Download the latest version from the [Releases](link) page.
+Network access is only used for things that explicitly need it, such as update checks, opening links, or connecting to local generator APIs like Automatic1111 and ComfyUI.
 
-### Initial Setup
-Upon first launch, configure the root directory containing your generated images. The application will begin indexing metadata in the background.
+## Free and Pro
 
-For detailed configuration options, refer to the **[[Configuration]]** page.
+The core app is open-source. Some heavier workflow features are unlocked with Pro or the 3-day trial.
+
+Free features include local indexing, search, metadata parsing, filters, tags, favorites, ratings, safe mode, image viewing, metadata inspection, Smart Library with limits, deduplication helpers, and local curation workflows.
+
+Pro unlocks generation integrations, Compare View, Analytics Explorer, batch export, bulk tagging, file management workflows, ComfyUI workspace features, and unlimited Smart Library clustering scale.
