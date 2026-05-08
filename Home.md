@@ -20,15 +20,15 @@ Image MetaHub helps you:
 
 ## Main areas
 
-- [[Getting Started]]
-- [[Library and Curation]]
-- [[Metadata Support]]
-- [[ComfyUI Integration]]
-- [[Automatic1111 Integration]]
-- [[Smart Library]]
-- [[Pro Features]]
-- [[Settings and Privacy]]
-- [[Troubleshooting]]
+- [Getting Started](https://github.com/LuqP2/Image-MetaHub/wiki/1.-Getting-Started)
+- [Library and Curation](https://github.com/LuqP2/Image-MetaHub/wiki/2.-Library-and-Curation)
+- [Metadata Support](https://github.com/LuqP2/Image-MetaHub/wiki/3.-Metadata-Support)
+- [ComfyUI Integration](https://github.com/LuqP2/Image-MetaHub/wiki/4.-ComfyUI-Integration)
+- [Automatic1111 Integration](https://github.com/LuqP2/Image-MetaHub/wiki/5.-Automatic1111-Integration)
+- [Smart Library](https://github.com/LuqP2/Image-MetaHub/wiki/6.-Smart-Library)
+- [Pro Features](https://github.com/LuqP2/Image-MetaHub/wiki/7.-Pro-Features)
+- [Settings and Privacy](https://github.com/LuqP2/Image-MetaHub/wiki/8.-Settings-and-Privacy)
+- [Troubleshooting](https://github.com/LuqP2/Image-MetaHub/wiki/9.-Troubleshooting)
 
 ## Local-first by design
 
